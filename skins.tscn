@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://dvr4npk7fdh18"]
+
+[ext_resource type="Script" uid="uid://2fcdbcv1d8bm" path="res://scripts/skins_menu.gd" id="1_skins"]
+[ext_resource type="Texture2D" uid="uid://8ih1mnwvjl8w" path="res://linedpaper.png" id="2_uptfv"]
+
+[node name="Skins" type="Control" unique_id=1698531654]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_skins")
+
+[node name="Background" type="TextureRect" parent="." unique_id=891861778]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_uptfv")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="." unique_id=1885054873]
+layout_mode = 0
+offset_top = 30.0
+offset_right = 1280.0
+offset_bottom = 110.0
+theme_override_font_sizes/font_size = 60
+text = "SKINS"
+horizontal_alignment = 1
+
+[node name="Player1" type="Control" parent="." unique_id=1823628212]
+anchors_preset = 0
+offset_left = 190.0
+offset_top = 120.0
+offset_right = 590.0
+offset_bottom = 600.0
+
+[node name="Title" type="Label" parent="Player1" unique_id=1926736579]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 32
+text = "PLAYER 1"
+horizontal_alignment = 1
+
+[node name="Preview" type="TextureRect" parent="Player1" unique_id=1412270534]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 55.0
+offset_right = 300.0
+offset_bottom = 405.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LeftButton" type="Button" parent="Player1" unique_id=363951733]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 420.0
+offset_right = 120.0
+offset_bottom = 480.0
+text = "<"
+
+[node name="SkinName" type="Label" parent="Player1" unique_id=882048581]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 420.0
+offset_right = 280.0
+offset_bottom = 480.0
+text = "Blue"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AbilityName" type="Label" parent="Player1" unique_id=129286419]
+layout_mode = 0
+offset_top = 486.0
+offset_right = 400.0
+offset_bottom = 520.0
+theme_override_font_sizes/font_size = 26
+text = "SPEED BOOST"
+horizontal_alignment = 1
+
+[node name="AbilityTip" type="Label" parent="Player1" unique_id=769115179]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 520.0
+offset_right = 380.0
+offset_bottom = 585.0
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="RightButton" type="Button" parent="Player1" unique_id=1759427993]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 420.0
+offset_right = 350.0
+offset_bottom = 480.0
+text = ">"
+
+[node name="Player2" type="Control" parent="." unique_id=435139082]
+anchors_preset = 0
+offset_left = 690.0
+offset_top = 120.0
+offset_right = 1090.0
+offset_bottom = 600.0
+
+[node name="Title" type="Label" parent="Player2" unique_id=642237482]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 32
+text = "PLAYER 2"
+horizontal_alignment = 1
+
+[node name="Preview" type="TextureRect" parent="Player2" unique_id=1017335198]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 55.0
+offset_right = 300.0
+offset_bottom = 405.0
+expand_mode = 1
+stretch_mode = 5
+flip_h = true
+
+[node name="LeftButton" type="Button" parent="Player2" unique_id=416701553]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 420.0
+offset_right = 120.0
+offset_bottom = 480.0
+text = "<"
+
+[node name="SkinName" type="Label" parent="Player2" unique_id=679138744]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 420.0
+offset_right = 280.0
+offset_bottom = 480.0
+text = "Blue"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AbilityName" type="Label" parent="Player2" unique_id=1901229356]
+layout_mode = 0
+offset_top = 486.0
+offset_right = 400.0
+offset_bottom = 520.0
+theme_override_font_sizes/font_size = 26
+text = "SPEED BOOST"
+horizontal_alignment = 1
+
+[node name="AbilityTip" type="Label" parent="Player2" unique_id=1200098566]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 520.0
+offset_right = 380.0
+offset_bottom = 585.0
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="RightButton" type="Button" parent="Player2" unique_id=1818510150]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 420.0
+offset_right = 350.0
+offset_bottom = 480.0
+text = ">"
+
+[node name="BackButton" type="Button" parent="." unique_id=229149327]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 620.0
+offset_right = 740.0
+offset_bottom = 680.0
+text = "Back"
+
+[connection signal="pressed" from="Player1/LeftButton" to="." method="_on_p1_left_button_pressed"]
+[connection signal="pressed" from="Player1/RightButton" to="." method="_on_p1_right_button_pressed"]
+[connection signal="pressed" from="Player2/LeftButton" to="." method="_on_p2_left_button_pressed"]
+[connection signal="pressed" from="Player2/RightButton" to="." method="_on_p2_right_button_pressed"]
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

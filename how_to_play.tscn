@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://co7lmsb0tvjtt"]
+
+[ext_resource type="Script" uid="uid://coxyxa4v5hlsc" path="res://scripts/how_to_play.gd" id="1_howto"]
+
+[node name="HowToPlay" type="Control" unique_id=1472797146]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_howto")
+
+[node name="Title" type="Label" parent="." unique_id=1407403592]
+layout_mode = 0
+offset_top = 30.0
+offset_right = 1280.0
+offset_bottom = 110.0
+theme_override_font_sizes/font_size = 60
+text = "HOW TO PLAY"
+horizontal_alignment = 1
+
+[node name="Text" type="Label" parent="." unique_id=2004156954]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 140.0
+offset_right = 1160.0
+offset_bottom = 590.0
+theme_override_font_sizes/font_size = 22
+text = "PLAYER 1:   A / D move     W jump     F shoot     R steal     S spin     E ability
+PLAYER 2:   J / L move     I jump     P shoot     O  steal     K spin     .  ability
+
+SHOOT:  hold shoot (even while running or jumping), let go in the green part
+3 POINTS:  shoot from far away
+STEAL:  press steal right next to the player with the ball
+BLOCK:  jump in front of a shooter. If you block it, they fall down!
+SPIN:  press spin while dribbling to go right through your defender
+ANKLES:  if you try to steal during a spin, YOU fall down for 1 second
+ABILITY:  every character has one. The bar fills slowly and jumps when you steal, block, score or break ankles. Press your ability key when it is full!
+
+First to 21 wins!"
+
+[node name="BackButton" type="Button" parent="." unique_id=875140810]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 620.0
+offset_right = 740.0
+offset_bottom = 680.0
+text = "Back"
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
